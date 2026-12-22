@@ -34,7 +34,7 @@
     "bull": "^4.16.5",
     "escape-html": "^1.0.3",
     "ioredis": "^6.0.0",
-    "mysql2": "^3.24.5",
+    "mysql2": "^3.25.0",
     "nats": "^2.29.3",
     "nestjs-zod": "^5.5.0",
     "passport": "^0.7.0",
